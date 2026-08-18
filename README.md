@@ -55,7 +55,7 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## Streamlit App Features
+## Streamlit App (https://adult-income-ml-assignment-nje5g48wkkh8hux6jaf56z.streamlit.app/)
 - Dataset upload option (CSV) for test data
 - Model selection dropdown
 - Display of all six evaluation metrics
