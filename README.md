@@ -23,8 +23,6 @@ This dataset satisfies the assignment constraints (minimum 12 features and 500 i
 ## c. Github Repository Link
 https://github.com/sesha-codeprism/adult-income-ml-assignment
 
-*(Replace with your actual public repository link after pushing)*
-
 ## d. Models used
 
 ### Comparison Table of Evaluation Metrics (on held-out test set)
@@ -57,7 +55,7 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## Streamlit App Features (as required)
+## Streamlit App Features
 - Dataset upload option (CSV) for test data
 - Model selection dropdown
 - Display of all six evaluation metrics
